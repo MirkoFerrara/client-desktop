@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane prefHeight="1219.0" prefWidth="1213.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.my.communicationbetweencontrollers.HomeController">
+   <children>
+      <ImageView fx:id="bgImg" pickOnBounds="true" smooth="false" StackPane.alignment="CENTER">
+         <viewport>
+            <Rectangle2D />
+         </viewport>
+      </ImageView>
+      <BorderPane fx:id="borderPane" prefHeight="1219.0" prefWidth="1221.0">
+                  <!-- style="-fx-background-image: url('file:/C:/Users/Mirko/Desktop/progetti%20scenebuilder/CommunicationBetweenControllers/target/classes/img/img2.png');" -->
+         <top>
+            <MenuBar prefHeight="26.0" prefWidth="1269.0" BorderPane.alignment="CENTER">
+              <menus>
+                <Menu mnemonicParsing="false" text="File">
+                  <items>
+                    <MenuItem mnemonicParsing="false" text="Close" />
+                        <SeparatorMenuItem mnemonicParsing="false" />
+                        <MenuItem mnemonicParsing="false" text="Unspecified Action" />
+                        <Menu mnemonicParsing="false" text="checkMenuItemTitle">
+                          <items>
+                            <MenuItem mnemonicParsing="false" text="Action 1" />
+                          </items>
+                        </Menu>
+                        <CheckMenuItem mnemonicParsing="false" selected="true" text="checkMenuItemItem" />
+                  </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Edit">
+                  <items>
+                    <MenuItem mnemonicParsing="false" text="Delete" />
+                  </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Help">
+                  <items>
+                    <MenuItem mnemonicParsing="false" text="About" />
+                  </items>
+                </Menu>
+                  <Menu mnemonicParsing="false" text="?">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Action 1" />
+                    </items>
+                  </Menu>
+              </menus>
+            </MenuBar>
+         </top>
+         <center>
+            <VBox fx:id="vBox" alignment="TOP_CENTER" BorderPane.alignment="CENTER_LEFT">
+               <children>
+                <TitledPane animated="false" prefHeight="0.0" text="Logout">
+                     <content>
+                        <VBox alignment="CENTER">
+                           <children>
+                              <Label fx:id="label" alignment="CENTER" prefHeight="0.0" prefWidth="600.0">
+                                 <font>
+                                    <Font size="30.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <Button fx:id="logout" alignment="TOP_LEFT" contentDisplay="CENTER" mnemonicParsing="false" onAction="#logout" text="Logout" />
+                           </children>
+                        </VBox>
+                     </content>
+                </TitledPane>
+                <TitledPane animated="false" text="Registrazione utente">
+                     <content>
+                        <VBox alignment="CENTER">
+                           <children>
+                              <TextField fx:id="submitTextField" alignment="CENTER" maxWidth="170.0" minWidth="100.0" prefWidth="100.0" promptText="username">
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin>
+                                 <font>
+                                    <Font size="17.0" />
+                                 </font>
+                              </TextField>
+                              <Label fx:id="submitTextLabel" alignment="CENTER" prefHeight="33.0" prefWidth="104.0" text="Label" textAlignment="CENTER">
+                                 <VBox.margin>
+                                    <Insets top="20.0" />
+                                 </VBox.margin>
+                                 <font>
+                                    <Font size="20.0" />
+                                 </font>
+                              </Label>
+                              <Button fx:id="suibmitButton" mnemonicParsing="false" onAction="#submit" text="Button">
+                                 <VBox.margin>
+                                    <Insets top="30.0" />
+                                 </VBox.margin>
+                                 <font>
+                                    <Font size="18.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </VBox>
+                     </content>
+                </TitledPane>
+                <TitledPane contentDisplay="CENTER" text="Image">
+                     <content>
+                        <VBox alignment="CENTER">
+                           <children>
+                              <ImageView fx:id="imageView" fitHeight="387.0" fitWidth="365.0" pickOnBounds="true">
+                                 <image>
+                                    <Image url="@../img/img1.png" />
+                                 </image>
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin>
+                              </ImageView>
+                              <Button fx:id="changeImageButton" alignment="CENTER" mnemonicParsing="false" onAction="#displayImage" prefHeight="40.0" prefWidth="164.0" text="Change Image">
+                                 <VBox.margin>
+                                    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+                                 </VBox.margin>
+                                 <font>
+                                    <Font size="18.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </VBox>
+                     </content>
+                </TitledPane>
+                  <TitledPane animated="false" prefHeight="0.0" text="CheckBox">
+                     <content>
+                        <VBox alignment="CENTER">
+                           <children>
+                              <Label fx:id="checkBoxLabel" text="OFF">
+                                 <font>
+                                    <Font size="22.0" />
+                                 </font>
+                              </Label>
+                              <CheckBox fx:id="checkBox" mnemonicParsing="false" onAction="#activateCheckBox" text="ON/OFF">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                                 <font>
+                                    <Font size="20.0" />
+                                 </font>
+                              </CheckBox>
+                           </children>
+                        </VBox>
+                     </content>
+                  </TitledPane>
+                  <TitledPane animated="false" prefHeight="0.0" text="Radio Button">
+                     <content>
+                        <VBox alignment="CENTER">
+                           <children>
+                              <HBox alignment="CENTER" spacing="20.0">
+                                 <children>
+                                    <RadioButton fx:id="firstRadioButton" mnemonicParsing="false" onAction="#activateRadioButton" text="First">
+                                       <font>
+                                          <Font size="20.0" />
+                                       </font>
+                                       <toggleGroup>
+                                          <ToggleGroup fx:id="radioGroup" />
+                                       </toggleGroup>
+                                    </RadioButton>
+                                    <RadioButton fx:id="secondRadioButton" mnemonicParsing="false" onAction="#activateRadioButton" text="Second" toggleGroup="$radioGroup">
+                                       <font>
+                                          <Font size="20.0" />
+                                       </font>
+                                    </RadioButton>
+                                    <RadioButton fx:id="thirdRadioButton" mnemonicParsing="false" onAction="#activateRadioButton" text="Third" toggleGroup="$radioGroup">
+                                       <font>
+                                          <Font size="20.0" />
+                                       </font>
+                                    </RadioButton>
+                                 </children>
+                              </HBox>
+                              <Label fx:id="radioButtonLabel" alignment="CENTER" prefHeight="36.0">
+                                 <font>
+                                    <Font size="25.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets top="20.0" />
+                                 </VBox.margin>
+                              </Label>
+                           </children>
+                        </VBox>
+                     </content>
+                  </TitledPane>
+               </children>
+               <BorderPane.margin>
+                  <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+               </BorderPane.margin>
+            </VBox>
+         </center>
+         <bottom>
+            <Pane BorderPane.alignment="CENTER" />
+         </bottom>
+      </BorderPane>
+   </children>
+</StackPane>
